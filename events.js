@@ -1,4 +1,4 @@
-const EventEmitter = require("events");
+const EventEmitter = require("ev ents");
 
 const eventEmitter = new EventEmitter();
 
